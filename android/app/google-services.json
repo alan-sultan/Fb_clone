@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "488220106012",
+    "project_id": "facebook-d9903",
+    "storage_bucket": "facebook-d9903.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488220106012:android:b28634a10c206637362ed9",
+        "android_client_info": {
+          "package_name": "com.example.facebook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6z4v70v0RdDn2JvjZO_0ZyC90gMurRDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:488220106012:android:f585d7fec5daa59a362ed9",
+        "android_client_info": {
+          "package_name": "com.example.facebook_clone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6z4v70v0RdDn2JvjZO_0ZyC90gMurRDg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
